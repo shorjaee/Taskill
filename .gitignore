@@ -1,0 +1,25 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller build artifacts & binaries (upload TaskIill.exe via GitHub Releases)
+build/
+dist/
+TaskIill.exe
+*.egg-info/
+
+# User-local config
+taskiill_config.json
+taskill_config.json
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
