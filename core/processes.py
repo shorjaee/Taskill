@@ -101,7 +101,7 @@ class ProcessManager:
                 has_win = pid in visible_pids
 
                 if self_proc:
-                    category = "TaskIill (Self)"
+                    category = "Taskill (Self)"
                 elif win_proc:
                     category = "Windows System"
                 elif user_prot:
@@ -140,7 +140,7 @@ class ProcessManager:
 
     def kill_process(self, pid: int, include_children: bool = False) -> Tuple[bool, str]:
         if is_self_process(pid):
-            return False, "Cannot terminate TaskIill itself."
+            return False, "Cannot terminate Taskill itself."
         try:
             proc = psutil.Process(pid)
             targets = [proc]

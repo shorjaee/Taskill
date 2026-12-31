@@ -68,7 +68,7 @@ class ServiceManager:
             if proc.returncode == 0:
                 return True, out or "Success"
             if "Access is denied" in out or proc.returncode == 5:
-                return False, "Access denied. Restart TaskIill as Administrator to modify services."
+                return False, "Access denied. Restart Taskill as Administrator to modify services."
             return False, out or f"sc.exe failed (exit code {proc.returncode})"
         except Exception as exc:
             return False, str(exc)

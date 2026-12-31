@@ -414,7 +414,7 @@ class ProcessesTab(QWidget):
             return
 
         if any(p.is_self for p in targets):
-            QMessageBox.information(self, "Protected", "TaskIill cannot terminate itself.")
+            QMessageBox.information(self, "Protected", "Taskill cannot terminate itself.")
             return
 
         if any(p.is_windows for p in targets):

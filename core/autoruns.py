@@ -211,7 +211,7 @@ class AutorunsManager:
                     winreg.DeleteValue(sk, entry.name)
                 return True, f"{'Enabled' if enable else 'Disabled'} {entry.name}."
             except PermissionError:
-                return False, "Access denied. Restart TaskIill as Administrator to modify HKLM entries."
+                return False, "Access denied. Restart Taskill as Administrator to modify HKLM entries."
             except OSError as exc:
                 return False, str(exc)
 
@@ -227,7 +227,7 @@ class AutorunsManager:
                     p.rename(target)
                 return True, f"{'Enabled' if enable else 'Disabled'} {entry.name}."
             except PermissionError:
-                return False, "Access denied. Restart TaskIill as Administrator."
+                return False, "Access denied. Restart Taskill as Administrator."
             except OSError as exc:
                 return False, str(exc)
 
@@ -246,7 +246,7 @@ class AutorunsManager:
                     return True, f"{'Enabled' if enable else 'Disabled'} scheduled task {entry.name}."
                 out = (proc.stderr or proc.stdout or "").strip()
                 if "Access is denied" in out:
-                    return False, "Access denied. Restart TaskIill as Administrator."
+                    return False, "Access denied. Restart Taskill as Administrator."
                 return False, out or "Failed to update scheduled task."
             except Exception as exc:
                 return False, str(exc)
@@ -261,7 +261,7 @@ class AutorunsManager:
                     winreg.DeleteValue(k, entry.name)
                 return True, f"Deleted {entry.name}."
             except PermissionError:
-                return False, "Access denied. Restart TaskIill as Administrator."
+                return False, "Access denied. Restart Taskill as Administrator."
             except OSError as exc:
                 return False, str(exc)
 
@@ -270,7 +270,7 @@ class AutorunsManager:
                 Path(entry.file_path).unlink(missing_ok=True)
                 return True, f"Deleted {entry.name}."
             except PermissionError:
-                return False, "Access denied. Restart TaskIill as Administrator."
+                return False, "Access denied. Restart Taskill as Administrator."
             except OSError as exc:
                 return False, str(exc)
 

@@ -1,4 +1,4 @@
-"""Main Window for TaskIill — Gaming RAM Booster, Task Manager & Autoruns.
+"""Main Window for Taskill — Gaming RAM Booster, Task Manager & Autoruns.
 
 Features:
 - Always-visible Task Manager Performance Header at the top
@@ -78,10 +78,10 @@ def restart_as_admin() -> None:
 
 
 def load_app_icon() -> QIcon:
-    ico = resource_path("assets/taskiill.ico")
+    ico = resource_path("assets/taskill.ico")
     if ico.exists():
         return QIcon(str(ico))
-    png = resource_path("assets/taskiill_logo.png")
+    png = resource_path("assets/taskill_logo.png")
     if png.exists():
         return QIcon(str(png))
     return QIcon()
@@ -109,7 +109,7 @@ class GlobalHotkeyFilter(QAbstractNativeEventFilter):
 class MainWindow(QMainWindow):
     def __init__(self) -> None:
         super().__init__()
-        self.setWindowTitle("TaskIill — Gaming RAM Booster, Task Manager & Autoruns")
+        self.setWindowTitle("Taskill — Gaming RAM Booster, Task Manager & Autoruns")
         self.resize(1280, 840)
         self.setMinimumSize(1020, 680)
 
@@ -143,7 +143,7 @@ class MainWindow(QMainWindow):
 
         # Brand Logo + Name
         logo_lbl = QLabel()
-        logo_path = resource_path("assets/taskiill_logo.png")
+        logo_path = resource_path("assets/taskill_logo.png")
         if logo_path.exists():
             pm = QPixmap(str(logo_path)).scaled(
                 28, 28, Qt.AspectRatioMode.KeepAspectRatio, Qt.TransformationMode.SmoothTransformation
@@ -151,7 +151,7 @@ class MainWindow(QMainWindow):
             logo_lbl.setPixmap(pm)
             tb.addWidget(logo_lbl)
 
-        self.app_title = QLabel("TaskIill")
+        self.app_title = QLabel("Taskill")
         self.app_title.setStyleSheet("font-size: 12.5pt; font-weight: 700;")
         tb.addWidget(self.app_title)
 
@@ -218,7 +218,7 @@ class MainWindow(QMainWindow):
 
         if not admin:
             elevate_btn = QPushButton("Run as Admin")
-            elevate_btn.setToolTip("Restart TaskIill with Administrator privileges")
+            elevate_btn.setToolTip("Restart Taskill with Administrator privileges")
             elevate_btn.clicked.connect(self._elevate)
             tb.addWidget(elevate_btn)
 
@@ -312,13 +312,13 @@ class MainWindow(QMainWindow):
         if not QSystemTrayIcon.isSystemTrayAvailable():
             return
         self.tray = QSystemTrayIcon(self.app_icon, self)
-        self.tray.setToolTip("TaskIill — Gaming RAM Booster")
+        self.tray.setToolTip("Taskill — Gaming RAM Booster")
 
         menu = QMenu()
-        act_show = QAction("Open TaskIill", self)
+        act_show = QAction("Open Taskill", self)
         act_boost = QAction("Gaming Boost (Kill + Trim RAM)", self)
         act_trim = QAction("Trim RAM Now", self)
-        act_quit = QAction("Exit TaskIill", self)
+        act_quit = QAction("Exit Taskill", self)
 
         act_show.triggered.connect(self._restore_from_tray)
         act_boost.triggered.connect(self._on_gaming_boost_clicked)
@@ -370,7 +370,7 @@ class MainWindow(QMainWindow):
             event.ignore()
             self.hide()
             self.tray.showMessage(
-                "TaskIill Running in Background",
+                "Taskill Running in Background",
                 "Press Ctrl+Shift+K anytime to Trim RAM, or right-click the tray icon to Exit.",
                 QSystemTrayIcon.MessageIcon.Information,
                 2500,
@@ -428,7 +428,7 @@ class MainWindow(QMainWindow):
         self.perf_header.update_metrics(snap, self.metrics)
         if self.tray:
             self.tray.setToolTip(
-                f"TaskIill — RAM: {snap.mem_used_gb:.1f}/{snap.mem_total_gb:.1f} GB ({snap.mem_percent:.0f}%) | CPU: {snap.cpu_percent:.0f}%"
+                f"Taskill — RAM: {snap.mem_used_gb:.1f}/{snap.mem_total_gb:.1f} GB ({snap.mem_percent:.0f}%) | CPU: {snap.cpu_percent:.0f}%"
             )
 
     def _tick_processes(self) -> None:
@@ -464,7 +464,7 @@ class MainWindow(QMainWindow):
         msg = f"Trimmed RAM across {res.trimmed_processes} processes — Freed {ram_txt}!"
         self._set_status(msg)
         if from_hotkey and self.tray:
-            self.tray.showMessage("TaskIill — RAM Trimmed", msg, QSystemTrayIcon.MessageIcon.Information, 2500)
+            self.tray.showMessage("Taskill — RAM Trimmed", msg, QSystemTrayIcon.MessageIcon.Information, 2500)
 
     def _on_gaming_boost_clicked(self) -> None:
         # Ensure Gaming Mode is active or confirm quick boost

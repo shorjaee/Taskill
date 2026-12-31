@@ -25,7 +25,7 @@ def resource_path(relative_path: str) -> Path:
     return get_app_dir() / relative_path
 
 
-CONFIG_PATH = get_app_dir() / "taskiill_config.json"
+CONFIG_PATH = get_app_dir() / "taskill_config.json"
 
 # Popular game launchers & anti-cheat helpers protected when 'Protect Game Launchers' is ON
 GAME_LAUNCHER_PROCESSES = {

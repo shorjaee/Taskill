@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/taskiill_logo.png" alt="TaskIill Logo" width="110" />
+  <img src="assets/taskill_logo.png" alt="Taskill Logo" width="110" />
 </p>
 
-<h1 align="center">TaskIill</h1>
+<h1 align="center">Taskill</h1>
 
 <p align="center">
   <b>Gaming RAM Booster, Windows Task Manager & Autoruns — with an Always-Visible Live Performance Header</b>
@@ -10,9 +10,9 @@
 
 ---
 
-## Why TaskIill?
+## Why Taskill?
 
-In Windows Task Manager, you have to switch tabs to see how much RAM is freed when you close background apps. **TaskIill** keeps a live 60-second **Performance Header** (Memory, CPU, Disk, Network, GPU) permanently visible at the top of the window so you can watch your RAM drop in real time the instant you kill background bloat or trim RAM before launching a game.
+In Windows Task Manager, you have to switch tabs to see how much RAM is freed when you close background apps. **Taskill** keeps a live 60-second **Performance Header** (Memory, CPU, Disk, Network, GPU) permanently visible at the top of the window so you can watch your RAM drop in real time the instant you kill background bloat or trim RAM before launching a game.
 
 ## Key Features
 
@@ -34,7 +34,7 @@ In Windows Task Manager, you have to switch tabs to see how much RAM is freed wh
 ## Download (No Python Required)
 
 1. Go to the **[Releases](../../releases)** page.
-2. Download **`TaskIill.exe`**.
+2. Download **`Taskill.exe`**.
 3. Run it directly (right-click → **Run as administrator** for full Services & HKLM Autoruns control).
 
 ---
@@ -51,14 +51,14 @@ python -m venv .venv
 .\.venv\Scripts\python main.py
 ```
 
-## Build Standalone `TaskIill.exe`
+## Build Standalone `Taskill.exe`
 
 ```powershell
 .\.venv\Scripts\pip install pyinstaller pillow
-.\.venv\Scripts\pyinstaller --noconfirm --clean --onefile --windowed --name TaskIill --icon assets\taskiill.ico --add-data "assets;assets" main.py
+.\.venv\Scripts\pyinstaller --noconfirm --clean --onefile --windowed --name Taskill --icon assets\taskill.ico --add-data "assets;assets" main.py
 ```
 
-The standalone executable will be generated at `dist\TaskIill.exe`.
+The standalone executable will be generated at `dist\Taskill.exe`.
 
 ---
 

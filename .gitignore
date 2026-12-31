@@ -8,14 +8,14 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-# PyInstaller build artifacts & binaries (upload TaskIill.exe via GitHub Releases)
+# PyInstaller build artifacts & binaries (upload Taskill.exe via GitHub Releases)
 build/
 dist/
-TaskIill.exe
+Taskill.exe
 *.egg-info/
 
 # User-local config
-taskiill_config.json
+taskill_config.json
 taskill_config.json
 
 # IDE / OS

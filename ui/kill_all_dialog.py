@@ -29,7 +29,7 @@ class KillAllDialog(QDialog):
         parent=None,
     ) -> None:
         super().__init__(parent)
-        self.setWindowTitle(f"TaskIill — {profile_label}: Kill Non-Windows Processes")
+        self.setWindowTitle(f"Taskill — {profile_label}: Kill Non-Windows Processes")
         self.resize(740, 500)
         self._targets = sorted(targets, key=lambda p: p.memory_mb, reverse=True)
 
