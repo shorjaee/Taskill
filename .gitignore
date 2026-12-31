@@ -11,12 +11,11 @@ __pycache__/
 # PyInstaller build artifacts & binaries (upload Taskill.exe via GitHub Releases)
 build/
 dist/
-Taskill.exe
+*.exe
 *.egg-info/
 
 # User-local config
-taskill_config.json
-taskill_config.json
+*_config.json
 
 # IDE / OS
 .vscode/
