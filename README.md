@@ -44,8 +44,8 @@ In Windows Task Manager, you have to switch tabs to see how much RAM is freed wh
 Requires **Windows 10/11** and **Python 3.10+**:
 
 ```powershell
-git clone https://github.com/shorjaee/TaskIill.git
-cd TaskIill
+git clone https://github.com/shorjaee/Taskill.git
+cd Taskill
 python -m venv .venv
 .\.venv\Scripts\pip install -r requirements.txt
 .\.venv\Scripts\python main.py
